@@ -1,0 +1,32 @@
+{
+  "game_name": "HorrorVale",
+  "game_type": "Horror RPG",
+  "site_type": "Review & Info Site",
+  "created_at": "2026-02-25T18:44:15.919978",
+  "updated_at": "2026-02-25T11:32:00.000000",
+  "seo": {
+    "title": "HorrorVale - Horror RPG Game Guide & Review",
+    "description": "Complete guide to HorrorVale - a horror RPG by BatWorks. 50+ hours of gameplay, 30+ party members, 4 Acts. Available on Steam & itch.io.",
+    "keywords": "HorrorVale, Horror RPG, BatWorks, Steam game, indie RPG, horror game review"
+  },
+  "monetization": {
+    "type": "affiliate",
+    "steam_link": "https://store.steampowered.com/app/1114650/HorrorVale/",
+    "itch_link": "https://batworks.itch.io/horrorvale",
+    "price": "$15.99"
+  },
+  "tasks": {
+    "pending": [
+      "Deploy to GitHub Pages / Vercel",
+      "Submit to Google Search Console",
+      "Build backlinks (Reddit, Discord, Twitter)",
+      "Set up Google Analytics"
+    ],
+    "completed": [
+      "Site structure created",
+      "SEO content generated",
+      "Game info verified (4.9/5 stars, 69 ratings)",
+      "Updated to review site model (not embedded)"
+    ]
+  }
+}

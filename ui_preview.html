@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HorrorVale - UI & Visual Design Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0,0,0,0.3);
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            font-size: 3em;
+            color: #e94560;
+            text-shadow: 0 0 20px rgba(233,69,96,0.5);
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #a0a0a0;
+        }
+        
+        .rating {
+            display: inline-block;
+            background: #f39c12;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .screenshot-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .screenshot-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(233,69,96,0.3);
+            border-color: #e94560;
+        }
+        
+        .screenshot-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .screenshot-info {
+            padding: 20px;
+        }
+        
+        .screenshot-info h3 {
+            color: #e94560;
+            margin-bottom: 10px;
+        }
+        
+        .features {
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .features h2 {
+            color: #e94560;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .feature-item {
+            background: rgba(233,69,96,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #e94560;
+        }
+        
+        .feature-item h4 {
+            color: #e94560;
+            margin-bottom: 10px;
+        }
+        
+        .color-palette {
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .color-palette h2 {
+            color: #e94560;
+            margin-bottom: 20px;
+        }
+        
+        .colors {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .color-swatch {
+            width: 150px;
+            text-align: center;
+        }
+        
+        .color-box {
+            height: 100px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        
+        .color-name {
+            font-size: 0.9em;
+            color: #a0a0a0;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #e94560, #c0392b);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(233,69,96,0.4);
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(233,69,96,0.6);
+        }
+        
+        .cta-container {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #666;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎮 HorrorVale</h1>
+            <p class="subtitle">Visual Design & UI Preview</p>
+            <div class="rating">⭐ 4.9/5 (69 ratings)</div>
+        </header>
+        
+        <!-- Game Screenshots Gallery -->
+        <div class="gallery">
+            <div class="screenshot-card">
+                <img src="https://img.itch.zone/aW1nLzczMzgzMDQucG5n/original/S63xM0.png" alt="HorrorVale Main Art">
+                <div class="screenshot-info">
+                    <h3>🎨 Main Key Art</h3>
+                    <p>Official promotional artwork featuring the protagonist Alice in the spooky world of HorrorVale</p>
+                </div>
+            </div>
+            
+            <div class="screenshot-card">
+                <img src="https://img.itch.zone/aW1nLzg1NTY1ODUucG5n/original/ThNFuy.png" alt="Game Scene">
+                <div class="screenshot-info">
+                    <h3>🏚️ Horror Town</h3>
+                    <p>Explore the haunted streets where zombies are your neighbors and ghosts hide in bathrooms</p>
+                </div>
+            </div>
+            
+            <div class="screenshot-card">
+                <img src="https://img.itch.zone/aW1nLzIzMzExODAwLnBuZw==/original/bcx42E.png" alt="Combat Scene">
+                <div class="screenshot-info">
+                    <h3>⚔️ Turn-Based Combat</h3>
+                    <p>Traditional RPG combat with a horror twist - face monsters in strategic battles</p>
+                </div>
+            </div>
+            
+            <div class="screenshot-card">
+                <img src="https://img.itch.zone/aW1nLzIzMzExODAyLnBuZw==/original/qTf1uW.png" alt="Party Members">
+                <div class="screenshot-info">
+                    <h3>👥 Party System</h3>
+                    <p>Recruit 30+ unique characters, each with their own abilities and personal stories</p>
+                </div>
+            </div>
+            
+            <div class="screenshot-card">
+                <img src="https://img.itch.zone/aW1nLzIzMzExODAzLnBuZw==/original/aUyXri.png" alt="World Map">
+                <div class="screenshot-info">
+                    <h3>🗺️ Exploration</h3>
+                    <p>Journey through spooky streets, creepy woods, scary bogs, and the Underworld</p>
+                </div>
+            </div>
+            
+            <div class="screenshot-card">
+                <img src="https://img.itch.zone/aW1nLzE2MzU3OTY3LnBuZw==/315x250%23c/yPnZvN.png" alt="Character Design">
+                <div class="screenshot-info">
+                    <h3>🎭 Character Design</h3>
+                    <p>Pixel art style with horror themes - cute meets creepy in perfect balance</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Visual Features -->
+        <div class="features">
+            <h2>🎨 Visual Design Features</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h4>Pixel Art Style</h4>
+                    <p>Classic 2D pixel art with modern polish, reminiscent of retro RPGs but with contemporary quality</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Horror Aesthetic</h4>
+                    <p>Dark color palette with spooky atmospheres - Halloween vibes throughout the game</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Character Variety</h4>
+                    <p>30+ unique character designs from zombies to ghosts, each with distinct visual identity</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Environment Design</h4>
+                    <p>Diverse locations from suburban horror to underworld depths, each with unique themes</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Color Palette -->
+        <div class="color-palette">
+            <h2>🎨 Color Palette Analysis</h2>
+            <div class="colors">
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #1a1a2e;"></div>
+                    <div class="color-name">Dark Purple<br>#1a1a2e</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #16213e;"></div>
+                    <div class="color-name">Deep Blue<br>#16213e</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #e94560;"></div>
+                    <div class="color-name">Horror Red<br>#e94560</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #f39c12;"></div>
+                    <div class="color-name">Warning Orange<br>#f39c12</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #2c3e50;"></div>
+                    <div class="color-name">Dark Gray<br>#2c3e50</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #34495e;"></div>
+                    <div class="color-name">Charcoal<br>#34495e</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- UI/UX Highlights -->
+        <div class="features">
+            <h2>💻 UI/UX Highlights</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h4>Turn-Based Interface</h4>
+                    <p>Clean combat UI with clear action buttons, health bars, and status indicators</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Dialogue System</h4>
+                    <p>Classic RPG text boxes with character portraits and choice selections</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Inventory Management</h4>
+                    <p>Grid-based inventory with item icons and detailed descriptions</p>
+                </div>
+                <div class="feature-item">
+                    <h4>Map Navigation</h4>
+                    <p>World map with location markers and fast travel points</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Call to Action -->
+        <div class="cta-container">
+            <h2 style="margin-bottom: 20px;">Ready to Experience HorrorVale?</h2>
+            <a href="https://store.steampowered.com/app/1114650/HorrorVale/" target="_blank" class="cta-button">
+                🎮 Get on Steam - $15.99
+            </a>
+            <br><br>
+            <a href="https://batworks.itch.io/horrorvale" target="_blank" style="color: #e94560; text-decoration: none;">
+                Also available on itch.io →
+            </a>
+        </div>
+        
+        <footer>
+            <p>HorrorVale © BatWorks | Fan Review Site | Not officially affiliated</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">
+                Game images are property of their respective owners and used for review purposes only.
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
